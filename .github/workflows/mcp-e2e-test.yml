@@ -1,3 +1,4 @@
+# Verified remote workflow edit via GitHub MCP (Workflows: Read & write)
 name: MCP E2E Test
 
 on:
