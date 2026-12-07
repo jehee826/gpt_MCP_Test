@@ -1,5 +1,5 @@
 const expectedMagic = 42;
-const actualMagic = 0; // intentional failure for MCP log-reading test
+const actualMagic = 42; // fixed after reading Actions log via MCP get_job_logs
 
 console.log('[mcp-check] starting verification...');
 if (actualMagic !== expectedMagic) {
