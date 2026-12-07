@@ -1,0 +1,22 @@
+name: MCP E2E Test
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      note:
+        description: Manual trigger note
+        required: false
+        default: from-mcp
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run MCP E2E check
+        run: node mcp-check.js
